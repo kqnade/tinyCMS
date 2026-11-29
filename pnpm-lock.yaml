@@ -57,8 +57,8 @@ importers:
         specifier: 5.3.1
         version: 5.3.1
       '@material-symbols/font-400':
-        specifier: 0.48.3
-        version: 0.48.3
+        specifier: 0.49.0
+        version: 0.49.0
       '@tinycms/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
@@ -651,8 +651,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@material-symbols/font-400@0.48.3':
-    resolution: {integrity: sha512-YDt5caQVp8hKJxtsEZ6/NMKpaqHQj5HzFDMEyc7XzwuNh8yfkbZwWwmBYPoNIeeg6Q3ubkRa1noeFXMgsNyEsA==}
+  '@material-symbols/font-400@0.49.0':
+    resolution: {integrity: sha512-YsA/RA+URng6sO/WLA4cHdCPEelcA1Bez8jt3mMG0Nxutv7ttoVtlJkxcWNt8HGXbyiFmADSwnZCvYyKQTHHgg==}
 
   '@oxc-project/types@0.156.0':
     resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
@@ -2154,7 +2154,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@material-symbols/font-400@0.48.3': {}
+  '@material-symbols/font-400@0.49.0': {}
 
   '@oxc-project/types@0.156.0': {}
 
