@@ -54,8 +54,8 @@ importers:
   apps/studio:
     dependencies:
       '@fontsource/zen-kaku-gothic-antique':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 5.3.2
+        version: 5.3.2
       '@material-symbols/font-400':
         specifier: 0.49.0
         version: 0.49.0
@@ -476,8 +476,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource/zen-kaku-gothic-antique@5.3.1':
-    resolution: {integrity: sha512-uOKE2su12PHMGP10+8o+I+4iM3q+VNsPVBfsQoEOGI4d0TTNmTawJ7OVIdKRSrrSt4MPOGdubjLWM/4f5C/NKQ==}
+  '@fontsource/zen-kaku-gothic-antique@5.3.2':
+    resolution: {integrity: sha512-jsUKfy4DpTiRAMSJ9ve9/BI/75VSrUE9sgSic5hhcbsM2MQbpOytg5JDsZOBtELIOGGzXVx7vNXO/vFXca+Y3A==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2040,7 +2040,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource/zen-kaku-gothic-antique@5.3.1': {}
+  '@fontsource/zen-kaku-gothic-antique@5.3.2': {}
 
   '@img/colour@1.1.0': {}
 
