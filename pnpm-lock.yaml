@@ -39,8 +39,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/database
       hono:
-        specifier: 4.13.24
-        version: 4.13.24
+        specifier: 4.13.27
+        version: 4.13.27
 
   apps/public-worker:
     dependencies:
@@ -48,8 +48,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/contracts
       hono:
-        specifier: 4.13.24
-        version: 4.13.24
+        specifier: 4.13.27
+        version: 4.13.27
 
   apps/studio:
     dependencies:
@@ -1357,8 +1357,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@4.13.24:
-    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
+  hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
 
   html-encoding-sniffer@7.0.0:
@@ -2672,7 +2672,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.13.24: {}
+  hono@4.13.27: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
